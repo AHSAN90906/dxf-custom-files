@@ -1,0 +1,6 @@
+{
+  "name": "DXF Custom Files",
+  "description": "Ultra-modern CNC fiber laser cutting DXF files, Islamic calligraphy, Jali gates, Darwaza designs, and custom metal wall frames. Serving Gujar Khan, Rawalpindi & worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
